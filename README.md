@@ -1,7 +1,7 @@
 - 👋 Hi, I’m Sina Soltani @sinasoltani123
-- 👀 I’m interested in AI, music , neuroscience, genetics and understanding the universe
-- 🌱 I’m currently learning RL,DNNs
-- 💞️ I’m looking to collaborate on anything AI related
+- 👀 I’m interested in AI, music, biology and ultimately understanding the universe
+- 🌱 I’m currently studying AI,DS
+- 💞️ I’m looking to collaborate on AI related projects
 - 📫 How to reach me sinas7684@gmail.com or sinasoltaniguitar@gmail.com
 
 <!---
